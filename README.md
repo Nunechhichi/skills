@@ -60,3 +60,7 @@ Tell the agent to read the skill file and follow it, for example:
 
 3. Put bundled scripts in `skills/<skill-name>/scripts/` and refer to them by their path inside the skill folder, never by an install location.
 4. Add the skill to the table above.
+
+## License
+
+[MIT](LICENSE)
