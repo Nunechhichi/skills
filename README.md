@@ -12,12 +12,10 @@ Each skill is a folder with a `SKILL.md` file, in the open [Agent Skills](https:
 
 ## Install
 
-Replace `<owner>/<repo>` with this repository's GitHub path.
-
 ### With the `skills` CLI
 
 ```bash
-npx skills add <owner>/<repo>
+npx skills add Nunechhichi/skills
 ```
 
 It asks which skills and which agents to install them for.
@@ -27,8 +25,8 @@ It asks which skills and which agents to install them for.
 Clone the repository and copy the skill folders you want into your agent's skills folder:
 
 ```bash
-git clone https://github.com/<owner>/<repo>.git
-cp -r <repo>/skills/create-tree <your-agent-skills-folder>/
+git clone https://github.com/Nunechhichi/skills.git
+cp -r skills/skills/create-tree <your-agent-skills-folder>/
 ```
 
 | Agent | Project skills folder | Personal skills folder |
